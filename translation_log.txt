@@ -1,0 +1,8 @@
+# Fast HTML Translation: Bulgarian → Uzbek
+
+Total files: 2964
+Translated: 2964
+Failed: 0
+Changes made: 8676
+Time: 36.9 minutes
+Speed: 1.3 files/second

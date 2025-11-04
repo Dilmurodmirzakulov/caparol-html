@@ -1,0 +1,15 @@
+# Media Compression Log
+# Date: 2025-11-03 23:29:23
+
+Settings:
+  JPG Quality: 90
+  PNG: Lossless
+  Video: H.264 CRF 20
+
+Results:
+  Total files: 5284
+  Compressed: 3587
+  JPG compressed: 3577
+  PNG compressed: 10
+  Videos compressed: 0
+  Space saved: 1434.56 MB
